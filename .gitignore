@@ -1,0 +1,20 @@
+.venv/
+venv/
+.cache/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Dataset folders
+data_splits/
+data_splits_clean/
+Image_Evaluation_Dataset/
+
+# Model weights
+fine_tuned_model_trial/
+fine_tuned_model_v2/
+fine_tuned_model_v3/
+
+# Secrets
+.env
+.streamlit/secrets.toml
