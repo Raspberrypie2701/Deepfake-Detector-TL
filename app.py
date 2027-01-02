@@ -6,6 +6,8 @@ from PIL import Image # Pillow is a python imaging library. this library allows 
 from transformers import AutoImageProcessor,AutoModelForImageClassification # transformer is a lib. of hugging face,pipeline it helps us to load model, Autoimage= input image ko model ke expected format me preprocess karta h. 
 import torch #model load karne ke liya
 import os
+st.write(list(st.secrets.keys()))
+st.stop()
 HF_TOKEN = st.secrets["HF_TOKEN"]
 st.title("DeepFake Photo & Video Detector")
 st.write("WELCOME!! SUNSHINE ")
