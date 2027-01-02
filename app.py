@@ -5,6 +5,8 @@ import tempfile #help to store video temporary in computer
 from PIL import Image # Pillow is a python imaging library. this library allows python to read,open,edit etc. an image.
 from transformers import AutoImageProcessor,AutoModelForImageClassification # transformer is a lib. of hugging face,pipeline it helps us to load model, Autoimage= input image ko model ke expected format me preprocess karta h. 
 import torch #model load karne ke liya
+import os
+HF_TOKEN = st.secrets["HF_TOKEN"]
 st.title("DeepFake Photo & Video Detector")
 st.write("WELCOME!! SUNSHINE ")
 
@@ -18,9 +20,9 @@ DEVICE = torch.device("mps" if torch.backends.mps.is_available() else "cpu") # u
 @st.cache_resource  # yeh model ko baar baar load hone se bachata h
 def load_model_v3():
 
-    processor = AutoImageProcessor.from_pretrained(MODEL_PATH)
+    processor = AutoImageProcessor.from_pretrained(MODEL_PATH,token=HF_TOKEN)
 
-    model = AutoModelForImageClassification.from_pretrained(MODEL_PATH)
+    model = AutoModelForImageClassification.from_pretrained(MODEL_PATH,token=HF_TOKEN)
 
     model.to(DEVICE) #model ko selectexd device per transfer karta h .
     model.eval()
