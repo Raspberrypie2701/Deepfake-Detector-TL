@@ -330,7 +330,9 @@ The deployment requires access to the Hugging Face-hosted V3 model. If the model
 
 14. Demo Video
 
-Project Demonstration: [Add the final demo video link here]
+Project Demonstration: [## 🎥 Project Demo
+
+[Watch / Download Demo Video](Demo/Deepfake_Detector_Demo.mp4)]
 
 The demonstration will cover:
 
